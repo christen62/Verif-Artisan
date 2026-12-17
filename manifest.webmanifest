@@ -1,0 +1,16 @@
+{
+  "name": "Vérif'Artisan",
+  "short_name": "Vérif'Artisan",
+  "description": "Vérifiez l'attestation d'assurance décennale de votre artisan.",
+  "lang": "fr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3F5F8",
+  "theme_color": "#2B5A86",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
